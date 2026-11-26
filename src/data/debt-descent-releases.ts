@@ -33,8 +33,7 @@ export interface Release {
 export const releases: Release[] = [
   {
     version: '1.23',
-    // Set to the day 1.23 goes live (Eastern, YYYY-MM-DD) before publishing.
-    date: '2026-11',
+    date: '2026-11-27',
     notes: `
 • Money: one screen for what comes in and what goes out. Each income, account and bill has its own row, and a tap opens just that one. Open it with Money on the Left over card (Plan tab) or on Upcoming (Payments tab), or from the ••• menu at the top of any tab. It takes the place of Income & bills.
 • More than one income. Add a second paycheck, a partner's pay or a side job with Add another income in Money, each with its own amount, how often it's paid and its payday. Left over counts them all, Upcoming lists each payment under the paycheck that covers it, whichever income it is, and payday notifications (Pro) cover every income's paydays.

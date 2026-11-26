@@ -32,6 +32,25 @@ export interface Release {
 
 export const releases: Release[] = [
   {
+    version: '1.23',
+    // Set to the day 1.23 goes live (Eastern, YYYY-MM-DD) before publishing.
+    date: '2026-11',
+    notes: `
+• Money: one screen for what comes in and what goes out. Each income, account and bill has its own row, and a tap opens just that one. Open it with Money on the Left over card (Plan tab) or on Upcoming (Payments tab), or from the ••• menu at the top of any tab. It takes the place of Income & bills.
+• More than one income. Add a second paycheck, a partner's pay or a side job with Add another income in Money, each with its own amount, how often it's paid and its payday. Left over counts them all, Upcoming lists each payment under the paycheck that covers it, whichever income it is, and payday notifications (Pro) cover every income's paydays.
+• More than one account. Once an income has a payday, add savings or cash beside your checking account with Add another account in Money, pick the account each income Deposits to, and set Paid from on a debt, a payment group or a bill with a due date. Without Pro, Upcoming's bank line checks your first account against what's paid from it before your next payday.
+• Cash ahead, with Pro, on the Payments tab: the next eight weeks of your paychecks, payments and bills, account by account. It names the first payment that would come up short, like "Rent on Fri, Dec 4 is $112 short in Checking", or says how far you're covered. With more than one account, set Keep at least on one, and Cash ahead calls a payment short when it takes that account under it. It's an estimate, built from the paychecks, payments and bills you've entered, not your other spending.
+• Tap to edit on the Plan tab: tap a debt's name to open its editor, tap Take-home income or a bill on Left over to edit it, and tap a promo deadline to open its debt at its promos.
+• Every tab now has a Hide amounts eye and a ••• menu with Money, Share progress and the exports, and on the Mac a Settings button. The Mac's File menu lists every export too.
+• On the Payments tab, once you have a credit card, Charge beside Log logs a new charge on it, and on iPad and the Mac a ••• on an upcoming payment holds Skip and Defer (on iPhone, press and hold the payment).
+• With Hide amounts on, VoiceOver says "Amount hidden" too, and a share card starts with its amounts off.
+• With the app lock on (Settings ▸ Privacy), notifications leave out names and amounts and have no Log payment button, Spotlight and Siri's suggestions leave your debts out, and Siri and Shortcuts say the app is locked before they ask for anything, and change nothing.
+• Fixes: a balance could miss a payment when two devices logged at the same time; Purge All Data now also deletes the weekly backups in iCloud Drive; Refinance's "You'd save" no longer counts what you put on a card you still use; and due dates hold on a device set to a non-Gregorian calendar.
+
+On more than one device? Until each one has 1.23, a device still on an earlier version shows only your first income and your first account, and its Left over counts only that income.
+`,
+  },
+  {
     version: '1.22.1',
     date: '2026-11-19',
     notes: `

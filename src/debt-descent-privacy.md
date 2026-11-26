@@ -39,7 +39,7 @@ Once a week, Debt Descent saves a backup of your plan, the same file as **Export
 
 If you turn on **Lock with Face ID** (or Touch ID, or Optic ID), your device's system does the check. Debt Descent never sees your face or fingerprint data, only whether the check passed.
 
-While the lock is on, the app also keeps your figures out of places outside it. Notifications leave out debt names and amounts, the widgets hide their figures, Spotlight and Siri show a debt's kind in place of its balance, and Siri and Shortcuts actions say the app is locked and change nothing.
+While the lock is on, the app also keeps your debts and figures out of places outside it. Notifications leave out debt names and amounts and have no Log payment button, the widgets hide their figures, nothing from the app appears in Spotlight, Siri suggests no debts (one you name to Siri shows its kind in place of its balance), and Siri and Shortcuts actions say the app is locked before they ask for anything, and change nothing.
 
 ## Statement import & scanning
 
@@ -68,7 +68,7 @@ Some of these files hold more than they show on the page. This is what each one 
 
 ## Notifications
 
-When due-date reminders, the payday notification, the promo notification, or the statement-day balance check are on, they are scheduled as local notifications on your device. That includes the reminder that follows a skipped or deferred payment. A reminder's **Log payment** button records the payment on your device. With the lock on, a notification says what it's about without a debt's name or an amount. No reminder data is sent anywhere.
+When due-date reminders, the payday notification, the promo notification, or the statement-day balance check are on, they are scheduled as local notifications on your device. That includes the reminder that follows a skipped or deferred payment. A reminder's **Log payment** button records the payment on your device. With the lock on, a notification says what it's about without a debt's name or an amount, and has no Log payment button. No reminder data is sent anywhere.
 
 ## Widgets, Siri, and Spotlight
 

@@ -32,6 +32,22 @@ export interface Release {
 
 export const releases: Release[] = [
   {
+    version: '1.23.2',
+    // Set to the day 1.23.2 goes live (Eastern, YYYY-MM-DD) before publishing.
+    date: '2026-11',
+    notes: `
+• A debt, payment group or bill with no Paid from of its own is now paid from the account your paycheck goes into, instead of your first account. Its Paid from menu says "Same as paycheck", so Cash ahead counts it against the account your pay actually reaches.
+`,
+  },
+  {
+    version: '1.23.1',
+    date: '2026-11-27',
+    notes: `
+• Cash ahead (Pro) now marks each account's low point on its chart, with the amount and the day, and puts dates along the bottom of the chart. The line beside each account's name shows just its balance today, so it stays on one line on iPhone.
+• The Payment groups card folds like the cards around it, and folded, it still shows how many groups you have and the next group payment.
+`,
+  },
+  {
     version: '1.23',
     date: '2026-11-26',
     notes: `

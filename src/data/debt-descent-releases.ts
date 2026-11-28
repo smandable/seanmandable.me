@@ -33,8 +33,9 @@ export interface Release {
 export const releases: Release[] = [
   {
     version: '1.23.2',
-    // Set to the day 1.23.2 goes live (Eastern, YYYY-MM-DD) before publishing.
-    date: '2026-11',
+    date: '2026-11-28',
+    mac: false,
+    note: 'The Mac gets it after 1.23.',
     notes: `
 • A debt, payment group or bill with no Paid from of its own is now paid from the account your paycheck goes into, instead of your first account. Its Paid from menu starts with "Same as paycheck", followed by that account's name, so Cash ahead (Pro) counts it against the account your pay actually reaches.
 • Cash ahead's figures below zero now read cleanly, like "~−$4,223" at an account's low point and "−10k" on the chart's scale.
@@ -43,6 +44,8 @@ export const releases: Release[] = [
   {
     version: '1.23.1',
     date: '2026-11-27',
+    mac: false,
+    note: 'The Mac gets it after 1.23.',
     notes: `
 • Cash ahead (Pro) now marks each account's low point on its chart, with the amount and the day, and puts dates along the bottom of the chart. The line beside each account's name shows just its balance today, so it stays on one line on iPhone.
 • The Payment groups card folds like the cards around it, and folded, it still shows how many groups you have and the next group payment.
@@ -51,6 +54,8 @@ export const releases: Release[] = [
   {
     version: '1.23',
     date: '2026-11-26',
+    mac: false,
+    note: 'The Mac version is still in Apple’s review.',
     notes: `
 • Money: one screen for what comes in and what goes out. Each income, account and bill has its own row, and a tap opens just that one. Open it with Money on the Left over card (Plan tab) or on Upcoming (Payments tab), or from the ••• menu at the top of any tab. It takes the place of Income & bills.
 • More than one income. Add a second paycheck, a partner's pay or a side job with Add another income in Money, each with its own amount, how often it's paid and its payday. Left over counts them all, Upcoming lists each payment under the paycheck that covers it, whichever income it is, and payday notifications (Pro) cover every income's paydays.

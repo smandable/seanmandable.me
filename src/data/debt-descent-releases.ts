@@ -36,7 +36,8 @@ export const releases: Release[] = [
     // Set to the day 1.23.2 goes live (Eastern, YYYY-MM-DD) before publishing.
     date: '2026-11',
     notes: `
-• A debt, payment group or bill with no Paid from of its own is now paid from the account your paycheck goes into, instead of your first account. Its Paid from menu says "Same as paycheck", so Cash ahead counts it against the account your pay actually reaches.
+• A debt, payment group or bill with no Paid from of its own is now paid from the account your paycheck goes into, instead of your first account. Its Paid from menu starts with "Same as paycheck", followed by that account's name, so Cash ahead (Pro) counts it against the account your pay actually reaches.
+• Cash ahead's figures below zero now read cleanly, like "~−$4,223" at an account's low point and "−10k" on the chart's scale.
 `,
   },
   {

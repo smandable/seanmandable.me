@@ -20,4 +20,10 @@ RedirectMatch 301 (?i)^/modernpar/?$ https://www.seanmandable.me/modern-par/
   <FilesMatch "\.[0-9A-Za-z_-]{8}\.(js|css)$">
     Header set Cache-Control "public, max-age=31536000, immutable"
   </FilesMatch>
+  # The resume is linked as sean-mandable-resume.pdf?v=N so a new upload shows
+  # at once. A PDF can't carry a canonical tag, so this header names the plain
+  # address as the one search engines should keep.
+  <Files "sean-mandable-resume.pdf">
+    Header set Link "<https://www.seanmandable.me/sean-mandable-resume.pdf>; rel=\"canonical\""
+  </Files>
 </IfModule>

@@ -32,6 +32,16 @@ export interface Release {
 
 export const releases: Release[] = [
   {
+    version: '1.23.3',
+    // The Mac had it first (Nov 30); set `date` to the iPhone and iPad day once it's live.
+    date: '',
+    macDate: '2026-11-30',
+    notes: `
+• Fix: on a card with a deferred-interest promo, the plan charged the card's rate on the whole balance. Now the plan charges no interest on a deferred-interest promo until its deadline, so the card's interest counts only the rest of its balance, and so does its minimum if that is set to Percent plus interest. Its payoff date can change. A promo your plan doesn't clear in time is charged the card's rate from its deadline on. The deferred interest that would post then is still a warning on Upcoming deadlines, not part of the plan.
+• When a new charge, a statement or an edit raises a balance, the line showing what it costs now says the interest is across all your debts, and how much of it is on that card or debt, like "adds about $443 in interest across all your debts, about $64 of it on this card". The figure itself hasn't changed.
+`,
+  },
+  {
     version: '1.23.2',
     date: '2026-11-28',
     mac: false,

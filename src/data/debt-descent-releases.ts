@@ -35,7 +35,7 @@ export const releases: Release[] = [
     version: '1.23.2',
     date: '2026-11-28',
     mac: false,
-    note: 'The Mac doesn’t have this version yet.',
+    note: 'The Mac gets these changes in 1.23.3.',
     notes: `
 • A debt, payment group or bill with no Paid from of its own is now paid from the account your paycheck goes into, instead of your first account. Its Paid from menu starts with "Same as paycheck", followed by that account's name, so Cash ahead (Pro) counts it against the account your pay actually reaches.
 • Cash ahead's figures below zero now read cleanly, like "~−$4,223" at an account's low point and "−10k" on the chart's scale.
@@ -45,7 +45,7 @@ export const releases: Release[] = [
     version: '1.23.1',
     date: '2026-11-27',
     mac: false,
-    note: 'The Mac doesn’t have this version yet.',
+    note: 'The Mac gets these changes in 1.23.3.',
     notes: `
 • Cash ahead (Pro) now marks each account's low point on its chart, with the amount and the day, and puts dates along the bottom of the chart. The line beside each account's name shows just its balance today, so it stays on one line on iPhone.
 • The Payment groups card folds like the cards around it, and folded, it still shows how many groups you have and the next group payment.

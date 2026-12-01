@@ -33,8 +33,7 @@ export interface Release {
 export const releases: Release[] = [
   {
     version: '1.23.3',
-    // The Mac had it first (Nov 30); set `date` to the iPhone and iPad day once it's live.
-    date: '',
+    date: '2026-12-01',
     macDate: '2026-11-30',
     notes: `
 • Fix: on a card with a deferred-interest promo, the plan charged the card's rate on the whole balance. Now the plan charges no interest on a deferred-interest promo until its deadline, so the card's interest counts only the rest of its balance, and so does its minimum if that is set to Percent plus interest. Its payoff date can change. A promo your plan doesn't clear in time is charged the card's rate from its deadline on. The deferred interest that would post then is still a warning on Upcoming deadlines, not part of the plan.

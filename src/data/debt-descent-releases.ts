@@ -34,8 +34,7 @@ export const releases: Release[] = [
   {
     version: '1.23.4',
     date: '2026-12-01',
-    mac: false,
-    note: "The Mac version is still in Apple's review.",
+    macDate: '2026-12-02',
     notes: `
 • A deferred-interest promo your plan doesn't clear by its deadline now adds its deferred interest to the plan. Interest left, your debt-free date and the method named cheapest all count it, so a method that misses a deadline is compared at what it really costs. The card's row on the Plan tab says so, like "$799 in interest, including $651 that posts when this plan misses the promo deadline". A promo cleared in time is unchanged.
 • Deadline (Pro) now puts first the promos that need your extra to clear in time and can with it, the soonest deadline first, and it counts deferred-interest promos as deadlines, ahead of promo rates. A promo your minimums already clear in time, or one your budget can't clear by its date, is ranked by rate with the rest. If your plan uses Deadline, its order and payoff figures can change.

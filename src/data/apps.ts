@@ -33,7 +33,7 @@ export const apps: App[] = [
     operatingSystem: 'iOS 26, iPadOS 26, macOS 26',
     applicationCategory: 'FinanceApplication',
     description:
-      'A debt-payoff planner that keeps your numbers on your devices and in your own iCloud. Add your debts, or point it at a statement PDF or scan the paper one with the camera and let it read them. Set what extra you can put toward them each month and it runs Snowball (the fast, motivating wins) and Avalanche (the least interest) side by side. Pro adds nine more ordering methods.',
+      'Debt Descent is a debt-payoff planner that keeps your numbers on your devices and in your own iCloud. Add your debts, or point it at a statement PDF or scan the paper one with the camera and let it read them. Set what extra you can put toward them each month and it runs Snowball (the fast, motivating wins) and Avalanche (the least interest) side by side. Pro adds nine more ordering methods.',
     links: [{ kind: 'appstore', label: 'App Store', href: 'https://apps.apple.com/us/app/debt-descent-payoff-planner/id6785269702', event: 'debt-descent-app-store' }],
   },
   {
@@ -45,7 +45,7 @@ export const apps: App[] = [
     operatingSystem: 'macOS 14 (Apple Silicon)',
     applicationCategory: 'UtilitiesApplication',
     description:
-      'A free, arm64-native replacement for MacPAR deLuxe. It verifies and repairs PAR2 and PAR1 sets, creates new recovery sets, and extracts RAR and zip archives, including multi-volume, password-protected, and self-extracting RAR sets. Drop a .par2 file or its folder on the window and it verifies, repairs any damage, then extracts the archive inside.',
+      'ModernPAR is a free, arm64-native replacement for MacPAR deLuxe. It verifies and repairs PAR2 and PAR1 sets, creates new recovery sets, and extracts RAR and zip archives, including multi-volume, password-protected, and self-extracting RAR sets. Drop a .par2 file or its folder on the window and it verifies, repairs any damage, then extracts the archive inside.',
     links: [
       { kind: 'download', label: 'Download', href: 'https://github.com/smandable/ModernPAR/releases/latest', event: 'modernpar-github-download' },
       { kind: 'github', label: 'GitHub', href: 'https://github.com/smandable/ModernPAR' },
@@ -75,7 +75,7 @@ export const apps: App[] = [
     operatingSystem: 'macOS 15',
     applicationCategory: 'SecurityApplication',
     description:
-      'A local password health auditor. You export a CSV from each browser you’ve used (Chrome, Arc, Firefox, or Apple Passwords for Safari), drop them in, and it finds the reused and compromised passwords, groups them by site worst-first, generates strong replacements, and walks you to each site’s change page. You approve every change, and ReKey never changes a password itself.',
+      'ReKey is a local password health auditor. You export a CSV from each browser you’ve used (Chrome, Arc, Firefox, or Apple Passwords for Safari), drop them in, and it finds the reused and compromised passwords, groups them by site worst-first, generates strong replacements, and walks you to each site’s change page. You approve every change, and ReKey never changes a password itself.',
     links: [
       { kind: 'appstore', label: 'Mac App Store', href: 'https://apps.apple.com/us/app/rekey-website-password-audit/id6783031023', event: 'rekey-app-store' },
       { kind: 'github', label: 'GitHub', href: 'https://github.com/smandable/ReKey' },
@@ -90,7 +90,7 @@ export const apps: App[] = [
     operatingSystem: 'macOS 13.5',
     applicationCategory: 'UtilitiesApplication',
     description:
-      'A menu bar app that shows the mount status of every external drive and mounts or unmounts one with a click. Group drives together and batch-mount or batch-unmount the whole group. Drives you unmounted stay unmounted: when macOS remounts one on its own after a USB disconnect, Saddle unmounts it again.',
+      'Saddle is a menu bar app that shows the mount status of every external drive and mounts or unmounts one with a click. Group drives together and batch-mount or batch-unmount the whole group. Drives you unmounted stay unmounted: when macOS remounts one on its own after a USB disconnect, Saddle unmounts it again.',
     links: [
       { kind: 'download', label: 'Download', href: 'https://github.com/smandable/Saddle/releases/latest', event: 'saddle-github-download' },
       { kind: 'github', label: 'GitHub', href: 'https://github.com/smandable/Saddle' },

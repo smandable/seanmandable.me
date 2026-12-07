@@ -12,7 +12,7 @@ const screenshots = [
   },
   {
     name: 'restored',
-    alt: 'The same window after repair. All 11 volumes have green checkmarks, and the status line reads Files restored successfully.',
+    alt: 'The same window after repair. All 11 volumes have green checkmarks, and the status line reads Repair complete.',
     caption: 'Repair rebuilds all three from the recovery blocks, then extraction starts on its own.',
   },
 ];
@@ -126,8 +126,8 @@ const faqSchema = {
       {screenshots.map((shot) => (
         <figure>
           <img
-            src={`/screenshots/modern-par-${shot.name}-1x.webp?v=2`}
-            srcset={`/screenshots/modern-par-${shot.name}-1x.webp?v=2 790w, /screenshots/modern-par-${shot.name}-2x.webp?v=2 1580w`}
+            src={`/screenshots/modern-par-${shot.name}-1x.webp?v=3`}
+            srcset={`/screenshots/modern-par-${shot.name}-1x.webp?v=3 790w, /screenshots/modern-par-${shot.name}-2x.webp?v=3 1580w`}
             sizes="(min-width: 816px) 768px, calc(100vw - 48px)"
             width="790"
             height="440"

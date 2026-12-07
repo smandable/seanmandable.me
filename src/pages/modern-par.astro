@@ -19,9 +19,10 @@ const screenshots = [
 
 // The questions people search for before downloading, rendered as the
 // visible FAQ and serialized as FAQPage JSON-LD. Facts checked against the
-// ModernPAR repo on 2026-10-16: arm64-only on macOS 14+, GPL-2.0-or-later,
-// not on the Mac App Store because of the GPL, RAR 2/3/5 and zip extraction,
-// repair and post-processing on by default, Sparkle updates from GitHub
+// ModernPAR repo on 2026-12-06 (v2.0.0): arm64-only on macOS 14+,
+// GPL-2.0-or-later, not on the Mac App Store because of the GPL, RAR 2/3/5,
+// zip, and 7z extraction, SFV and MD5 checks, PAR2 sets with subfolders,
+// Finder services, repair and post-processing on by default, Sparkle updates from GitHub
 // Releases, and no network use besides Sparkle.
 const faqs = [
   {
@@ -46,11 +47,19 @@ const faqs = [
   },
   {
     q: 'Can it create PAR2 files?',
-    a: 'Yes. Add the files (all from one folder), pick the redundancy, and ModernPAR writes the index and recovery files into that folder. The sets it makes verify in par2cmdline and MultiPar too.',
+    a: 'Yes. Add files or a whole folder (subfolders included), pick the redundancy, and ModernPAR writes the index and recovery files into the folder that holds them. The sets it makes verify in par2cmdline and MultiPar too.',
   },
   {
     q: 'Which archives can it extract?',
-    a: 'RAR versions 2, 3, and 5 (multi-volume, password-protected, and encrypted-header archives too), and zip, including ZipCrypto and WinZip AES. ModernPAR extracts a set as soon as it verifies or is repaired. To stop that, turn off Automatically post-process files after repair in Settings ▸ Post-processing.',
+    a: 'RAR versions 2, 3, and 5 (multi-volume, password-protected, and encrypted-header archives too), zip (including ZipCrypto and WinZip AES), and 7z (including split .7z.001 sets, but not encrypted 7z archives). ModernPAR extracts a set as soon as it verifies or is repaired. To stop that, turn off Automatically post-process files after repair in Settings ▸ Post-Processing.',
+  },
+  {
+    q: 'Can it check SFV and MD5 files?',
+    a: 'Yes. Open an .sfv or .md5 file the way you would open a .par2, and ModernPAR marks each file it lists as OK, damaged, or missing. These files hold no recovery data, so it can check the files but can’t repair them. When every file checks out, it goes on to extract the archive, the same as after a clean PAR2 verify.',
+  },
+  {
+    q: 'Does it work from Finder?',
+    a: 'Yes. Select files or a folder in Finder, Control-click, and choose Verify or Extract with ModernPAR or Create PAR2 Set with ModernPAR from the Services menu. Opening a folder opens every PAR set inside it, subfolders included.',
   },
   {
     q: 'Why does ModernPAR ask for access to a folder?',
@@ -76,7 +85,7 @@ const faqSchema = {
 <Layout
   ogImage="/og/modern-par.png"
   title="ModernPAR, a MacPAR deLuxe Replacement"
-  description="ModernPAR is a free, arm64-native replacement for MacPAR deLuxe. It repairs PAR2 and PAR1 sets, creates recovery sets, and extracts RAR and zip archives."
+  description="ModernPAR is a free, arm64-native replacement for MacPAR deLuxe. It repairs PAR2 and PAR1 sets, creates recovery sets, and extracts RAR, zip, and 7z archives."
 >
   <div class="flex flex-col items-center py-12 text-center sm:py-20">
     <div class="flex max-w-[65ch] flex-col items-center">
@@ -90,7 +99,7 @@ const faqSchema = {
       <h1 class="mt-8 text-3xl font-bold tracking-tight sm:text-4xl">ModernPAR</h1>
       <p class="mt-4 text-lg leading-relaxed text-slate-600">
         ModernPAR is an arm64-native replacement for MacPAR deLuxe. Verify and repair PAR2 and PAR1
-        sets, create new recovery sets, and extract RAR and zip archives.
+        sets, create new recovery sets, check SFV and MD5 files, and extract RAR, zip, and 7z archives.
         Drop a <code class="rounded bg-slate-100 px-1 py-0.5 text-base">.par2</code> file on the
         window and it verifies, repairs any damage, then extracts what’s inside.
       </p>
@@ -108,7 +117,8 @@ const faqSchema = {
         Download the .dmg<span class="sr-only"> (opens in new tab)</span>
       </a>
       <p class="mt-4 text-sm text-slate-500">
-        Signed and notarized, for Apple Silicon Macs on macOS 14 or later. Updates
+        Version 2.0.0, released December 6, 2026. Signed and notarized, for Apple
+        Silicon Macs on macOS 14 or later. Updates
         itself through Sparkle. Free software under GPL-2.0-or-later.
       </p>
     </div>

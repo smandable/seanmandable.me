@@ -45,7 +45,7 @@ export const apps: App[] = [
     operatingSystem: 'macOS 14 (Apple Silicon)',
     applicationCategory: 'UtilitiesApplication',
     description:
-      'ModernPAR is a free, arm64-native replacement for MacPAR deLuxe. It verifies and repairs PAR2 and PAR1 sets, creates new recovery sets, and extracts RAR and zip archives, including multi-volume, password-protected, and self-extracting RAR sets. Drop a .par2 file or its folder on the window and it verifies, repairs any damage, then extracts the archive inside.',
+      'ModernPAR is a free, arm64-native replacement for MacPAR deLuxe. It verifies and repairs PAR2 and PAR1 sets, creates new recovery sets, checks SFV and MD5 files, and extracts RAR, zip, and 7z archives, including multi-volume, password-protected, and self-extracting RAR sets. Drop a .par2 file or its folder on the window and it verifies, repairs any damage, then extracts the archive inside.',
     links: [
       { kind: 'download', label: 'Download', href: 'https://github.com/smandable/ModernPAR/releases/latest', event: 'modernpar-github-download' },
       { kind: 'github', label: 'GitHub', href: 'https://github.com/smandable/ModernPAR' },

@@ -32,6 +32,19 @@ export interface Release {
 
 export const releases: Release[] = [
   {
+    version: '1.23.5',
+    date: '2026-12-09',
+    macDate: '2026-12-08',
+    notes: `
+• On iPhone Duo, the tabs and the app's buttons now sit in a column at the side of the screen, folded or unfolded, and the title row is gone, which leaves more room for your plan.
+• Logging a new charge now ends with "Charge logged" and the amount and the card, so you know it saved. If that card already has a charge for the same amount on the same day, the app warns you before you log it again.
+• Import statement now fills in a card's credit limit, along with the balance, APR, minimum and dates it already read.
+• On the Payments tab, a payment group's name now opens its editor, the way a debt's name does on the Plan tab.
+• Fix: the Upcoming deadlines warning that your plan misses a promo's deadline now checks when your plan clears that promo, not the whole card. Before, it could warn about a promo your plan clears in time, because the rest of the card takes longer.
+• Settings has a new Feedback section: rate Debt Descent, send feedback or suggest a feature. On the Mac, the same three are in the Help menu too.
+`,
+  },
+  {
     version: '1.23.4',
     date: '2026-12-01',
     macDate: '2026-12-02',

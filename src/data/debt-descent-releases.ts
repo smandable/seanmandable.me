@@ -32,6 +32,16 @@ export interface Release {
 
 export const releases: Release[] = [
   {
+    version: '1.24',
+    date: '2026-12-16',
+    macDate: '2026-12-15',
+    notes: `
+• Your 2026 on one card. In December and January, the year card in Share progress (in the ••• menu) is "Your 2026": what you paid in 2026, the interest you saved, the debts you cleared and your debt-free date.
+• The card stays through January with its figures stopped at December 31, so you can share the whole year after it ends. Once you've made a payment in 2027, a card for the new year sits beside it.
+• From December 26 through January, the Progress tab shows what you paid in 2026, with a "Share your 2026" button that opens the card.
+`,
+  },
+  {
     version: '1.23.5',
     date: '2026-12-09',
     macDate: '2026-12-08',

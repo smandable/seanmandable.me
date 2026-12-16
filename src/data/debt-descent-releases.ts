@@ -32,6 +32,21 @@ export interface Release {
 
 export const releases: Release[] = [
   {
+    version: '1.25',
+    date: '2026-12-18',
+    notes: `
+• Skip or defer a bill. Under Upcoming payments on the Payments tab, press and hold a bill (right-click on the Mac) to skip it, or to move a monthly or yearly one to next month. Your paycheck totals follow along.
+• Pay a card in full every month? Keep it out of your payoff plan and still see its next statement in Upcoming payments: choose "Paid in full every month" in the card's ••• menu on the Plan tab.
+• History now lists each statement you import and each balance you correct, and says when one moved your debt-free date. It also totals the interest your statements charged this year.
+• A new widget, This paycheck, shows what's left to pay before your next payday. Set your payday in Money to use it.
+• Put more toward debt for one month (Pro): enter it beside "This month only", under your monthly extra, and next month your plan goes back to your usual extra.
+• If you're paid weekly or every two weeks and your payday is in Money, Planned windfalls now tells you when a month brings an extra paycheck, and how much of it is spare. Adding it to your plan is Pro.
+• The app icon can show how many payments and bills are due today or past due. Turn on "Badge on the app icon" under Notifications in Settings.
+• Help is now inside the app and works offline. Search the answers in Settings, or tap the ? beside a card's title on the Plan tab.
+• Fix: the line showing what a new charge costs could disagree with your plan when the charge changed which debt you pay first. Now they agree, and the line tells you when your payoff order changes.
+`,
+  },
+  {
     version: '1.24',
     date: '2026-12-16',
     macDate: '2026-12-15',

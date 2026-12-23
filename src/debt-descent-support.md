@@ -24,7 +24,7 @@ Yes. Your data lives on your device and in your own private iCloud, where I can'
 Yes, and it's free. In Settings ▸ Privacy, turn on **Lock with Face ID** (it's off by default). Debt Descent then asks for Face ID each time it opens or comes back to the front, and covers what's on screen in the app switcher. On a device with Touch ID or Optic ID the switch names that instead, and on one with neither it uses your passcode. On the Mac it asks for Touch ID or your password when the app opens and after your Mac sleeps or its screen locks. The lock is set on each device separately. While it's on, the Lock Screen widget hides its figures until you unlock your phone. Starting with 1.23, notifications also have no Log payment button while it's on, nothing from the app shows in Spotlight, Siri suggests no debts, and Siri and Shortcuts say the app is locked before they ask for anything. If the device has no passcode, Debt Descent asks you to set one in the Settings app first.
 
 **Can I hide the amounts for a screen share?**
-Yes. In Settings ▸ Privacy, turn on **Hide amounts**, and every dollar figure is blurred until you tap it (click it on the Mac). A figure you tap blurs again after a few seconds. Dates stay readable, and a money field you're typing in isn't blurred. On the Mac, View ▸ Hide Amounts (⇧⌘H) turns it on and off too. It's free and set on each device separately. VoiceOver still reads every figure.
+Yes. In Settings ▸ Privacy, turn on **Hide amounts**, and every dollar figure is blurred until you tap it (click it on the Mac). A figure you tap blurs again after a few seconds. Dates stay readable, and a money field you're typing in isn't blurred. On the Mac, View ▸ Hide Amounts (⇧⌘H) turns it on and off too. It's free and set on each device separately. VoiceOver says "hidden amount" in place of each figure, and its Show amount action reads the line in full.
 
 **Does my data sync between my iPhone, iPad, and Mac?**
 Yes, automatically, and it's free for everyone. Just be signed in to iCloud with the same Apple Account on each device; there's nothing to set up in the app. If you're not signed in, Debt Descent works fully on-device, and syncing picks up when you sign in.
@@ -97,7 +97,7 @@ Yes. On the Plan tab, tap **Money** on the Left over card, open your pay, and se
 Yes. Open **Money** from the Left over card, tap your pay, and tap **Scan a paystub** to photograph one with the camera (iPhone and iPad), or **Read from a paystub…** to use a photo or a PDF. A review sheet shows the net pay and pay frequency it found so you can check both against the stub, and nothing is saved until you confirm. They go in as your take-home pay and cadence. Like statement reading, it runs on your device, and the paystub is never uploaded.
 
 **Can I hide paydays with nothing due?**
-Yes. In Settings ▸ Plan, turn off **Paydays with nothing due** (it's on by default). Upcoming payments then lists only the paydays with something to pay, and leaves out headers like "Payday · Wed, Oct 7 · nothing due". The setting is per device.
+Yes. In Settings ▸ Payments, turn off **Paydays with nothing due** (it's on by default). Upcoming payments then lists only the paydays with something to pay, and leaves out headers like "Payday · Wed, Oct 7 · nothing due". The setting is per device.
 
 **Can it tell me if what's in the bank covers my payments?**
 Yes, if you type the balance in. In Money, once you've set a payday, the **Bank balance** row takes what's in your account today. Upcoming payments then says whether it covers what's due before your next payday, like "$900.00 in the bank · $488.00 to spare" or "$300.00 in the bank · $112.00 short". Debt Descent can't see your account, so the figure is an estimate that knows only the number you entered, the payments you log, and the bills you mark paid. After your next payday it waits for a new balance. Starting with 1.23, with two or more accounts, the line checks your first account against what's paid from it, like "$500.00 in Checking, $612.00 due from it · $112.00 short". With Pro, the Cash ahead card under it looks eight weeks out, and with two or more accounts it takes the bank line's place. The balance is optional, and it syncs to your other devices but isn't in the JSON backup.
@@ -245,7 +245,7 @@ Yes, and it's free, starting with 1.25. Add the **This paycheck** widget. It lis
 Yes. Long-press the widget, choose Edit Widget, and set **Count in** to Days. The number then ticks down each morning.
 
 **Is there a menu bar item on the Mac?**
-Yes. In Settings ▸ Plan, turn on **Show in the menu bar**. Your method's glyph and your debt-free month sit in the menu bar, and clicking them shows what's left with a **Log Payment** button.
+Yes. In Settings ▸ Menu bar, turn on **Show in the menu bar**. Your method's glyph and your debt-free month sit in the menu bar, and clicking them shows what's left with a **Log Payment** button.
 
 ## Text size, VoiceOver, and currency
 

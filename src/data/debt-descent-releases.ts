@@ -32,6 +32,27 @@ export interface Release {
 
 export const releases: Release[] = [
   {
+    version: '1.26',
+    date: '2026-12-26',
+    notes: `
+• On iPhone, each debt is now a short row, so more of them fit on the screen: its name, payoff month, balance and this month's payment. Tap one to open the rest, like its balance field and ••• menu.
+• See your payments on a calendar. In Upcoming payments on the Payments tab, choose the calendar icon, then a day to see what's due.
+• Edit from Upcoming payments. Tap the name of a bill, a debt or a payment group to change it.
+• See why your debt-free date moved. "What moved it", by the date on the Plan tab, lists what changed since a day you pick, and what each change did to your date and your interest.
+• Three new kinds of debt: paycheck advances, buy now, pay later plans, and leases. Add a debt and choose one as its type.
+• Debt-to-income: enter your gross pay in Money, and Left over shows how much of it your required payments take.
+• When a deferred-interest promo's deadline passes, the app asks whether you cleared it in time. Until you answer, your plan counts that interest, so with an old promo still on a card, your debt-free date can move later after this update.
+• You can hide a promo's deadline warning for a while, or for good.
+• Pay one debt off by a date (Pro). Choose "Pay off by a date" in the debt's ••• menu, pick a date, and see what it takes.
+• Add a budget page to your plan's PDF, or share it by itself (Pro): income, bills, debts and what's left each month.
+• The Progress chart now shows your whole payoff at once.
+• When you replace your plan, the old one is kept on your device for 30 days. You can put it back in Settings, under Backups.
+• Fix: on iPhone, removing a balance under "Balances at other rates" could close the app.
+• Fix: Progress could freeze when you made the text size smaller.
+• Fix: for some people, settings like your extra and your income didn't sync between devices.
+`,
+  },
+  {
     version: '1.25',
     date: '2026-12-18',
     notes: `

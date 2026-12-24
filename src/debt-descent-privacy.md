@@ -3,7 +3,7 @@ title: Debt Descent Privacy Policy
 description: Debt Descent collects nothing. Your data stays on your device and in your own private iCloud.
 ---
 
-_Last updated: December 18, 2026_
+_Last updated: December 26, 2026_
 
 **Debt Descent does not collect any of your data, and has no servers of its own.** There are no accounts, no sign-ups, and no analytics or tracking. I can't see your data, on your device or in your iCloud.
 
@@ -19,7 +19,9 @@ Some of your plan syncs through iCloud's key-value storage instead, which is als
 
 - your extra each month, any changes you've scheduled to it, and the extra your Progress tab's baseline plan uses
 - your payoff method, and whether payments roll forward once a debt is paid off
-- your income: how much each paycheck brings, how often you're paid, your payday, its name if you've given it one, and the account it's deposited to
+- the month you want a debt gone by, if you've set one
+- which paid-off debts you've already answered a payment group's question about
+- your income: how much each paycheck brings, what it is before taxes if you've entered that, how often you're paid, your payday, its name if you've given it one, and the account it's deposited to
 - any other incomes you've added, with the same details
 - your bank balance, if you've entered one, and when you entered it
 - your accounts: their names, whether each is checking, savings, or cash, their balances, the minimum you keep in each, and which account each debt, payment group, and bill is paid from (**Paid from**)
@@ -27,13 +29,19 @@ Some of your plan syncs through iCloud's key-value storage instead, which is als
 - any payment you've skipped or deferred, and the record of payments you've cleared from History
 - where your plan stood at the start of each year (for the year card): your debts' balances on January 1, and the debt-free month your plan showed then
 
-The skip, clear, and start-of-year records hold amounts, months, and dates. They point to a debt by an internal ID, not its name, and they hold no notes. As with the rest of your iCloud data, I can't see any of it.
+The skip, clear, and start-of-year records hold amounts, months, and dates. Those records, the target months, and the payment group answers point to a debt by an internal ID, not its name, and they hold no notes. As with the rest of your iCloud data, I can't see any of it.
 
 If you stop syncing later, by signing out of iCloud or turning it off for this app in your device's iCloud settings, the system removes the synced copy from that device. Your data isn't lost: it stays in your own private iCloud, still unreadable to me, and reappears when you sign back in. If you want a copy that lives only on your device, use the free **Export to JSON** before signing out.
 
 ## Weekly backups
 
-Once a week, Debt Descent saves a backup of your plan, the same file as **Export to JSON**, in its own folder in your iCloud Drive. It's stored under your Apple Account, where I can't see it, and it holds the same data iCloud sync already keeps. The app keeps the last eight. You can turn it off with **Weekly backup to iCloud Drive** in Settings ▸ Backups, and delete the files in Files or the Finder like any other file. **Purge All Data** deletes them too, the backups from every device.
+Once a week, Debt Descent saves a backup of your plan, the same file as **Export to JSON**, in its own folder in your iCloud Drive. It's stored under your Apple Account, where I can't see it, and it holds the same data iCloud sync already keeps. The app keeps the last eight. While it's on, the app also saves your plan there just before another plan replaces it, and keeps the last three of those. You can turn it off with **Weekly backup to iCloud Drive** in Settings ▸ Backups, and delete the files in Files or the Finder like any other file. **Purge All Data** deletes them too, the backups from every device. If you choose **Back up, then purge**, the backup it saves first stays.
+
+When another plan replaces yours, the app also keeps the old one on that device for 30 days, whether or not iCloud Drive is on. Settings ▸ Backups lists each copy and can put it back. **Purge All Data** deletes the copies on the device you use it on; on your other devices they go after their 30 days.
+
+## What moved your date
+
+To show what moved your debt-free date, the app keeps a daily record of your plan on each device for about 13 months. It isn't synced to iCloud, and it isn't in any backup file the app makes. It starts over when another plan replaces yours, and **Purge All Data** deletes it.
 
 ## Face ID and Touch ID
 

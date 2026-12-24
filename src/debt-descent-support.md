@@ -275,7 +275,7 @@ Yes, and it's free, starting with 1.25. Add the **This paycheck** widget. It lis
 Yes. Long-press the widget, choose Edit Widget, and set **Count in** to Days. The number then ticks down each morning.
 
 **Is there a menu bar item on the Mac?**
-Yes. In Settings ▸ Menu bar, turn on **Show in the menu bar**. Your method's glyph and your debt-free month sit in the menu bar, and clicking them shows what's left with a **Log Payment** button. Starting with 1.26, the menu bar says "Locked" in place of the month while Debt Descent is locked, until you unlock it. Notifications already showing that name a debt or an amount are taken down too.
+Yes. In Settings ▸ Menu bar, turn on **Show in the menu bar**. Your method's glyph and your debt-free month sit in the menu bar, and clicking them shows what's left with a **Log Payment** button. Starting with 1.26, the menu bar says "Locked" in place of the month while Debt Descent is locked, until you unlock it.
 
 ## Text size, VoiceOver, and currency
 

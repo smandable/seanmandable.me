@@ -34,7 +34,8 @@ export const releases: Release[] = [
   {
     version: '1.26',
     date: '2026-12-27',
-    note: 'The Mac gets 1.26 as soon as Apple approves it.',
+    mac: false,
+    note: 'The Mac skips 1.26 and goes straight to 1.27.',
     notes: `
 • On iPhone, each debt is now a short row, so more of them fit on the screen: its name, payoff month, balance and this month's payment. Tap one to open the rest, like its balance field and ••• menu.
 • See your payments on a calendar. In Upcoming payments on the Payments tab, choose the calendar icon, then a day to see what's due.
